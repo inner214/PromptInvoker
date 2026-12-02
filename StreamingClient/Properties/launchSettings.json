@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "StreamingClient": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "OpenAI__ApiKey": "",
+        "OpenAI__Endpoint": ""
+      }
+    }
+  }
+}

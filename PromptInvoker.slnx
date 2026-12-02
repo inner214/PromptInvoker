@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NonStreamingClient/NonStreamingClient.csproj" Id="1f694408-21c8-48e4-8fa9-64ce00241fe7" />
+  <Project Path="Shared/Shared.csproj" />
+  <Project Path="StreamingClient/StreamingClient.csproj" Id="cbdd5102-ff3a-4e75-816b-dabd97be6864" />
+</Solution>
